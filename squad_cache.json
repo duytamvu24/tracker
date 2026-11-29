@@ -104,6 +104,13 @@
       "marktwert": 7903891,
       "position": "MF",
       "mw_aenderung": 188663
+    },
+    {
+      "id": "3470",
+      "name": "Caci",
+      "marktwert": 17452503,
+      "position": "ABW",
+      "mw_aenderung": 113614
     }
   ],
   "3181699": [
@@ -211,6 +218,13 @@
       "marktwert": 2626925,
       "position": "ST",
       "mw_aenderung": 162759
+    },
+    {
+      "id": "10004",
+      "name": "Ebnoutalib",
+      "marktwert": 23021727,
+      "position": "ST",
+      "mw_aenderung": 115579
     }
   ],
   "3181707": [
@@ -497,6 +511,13 @@
       "marktwert": 10908930,
       "position": "ABW",
       "mw_aenderung": 163017
+    },
+    {
+      "id": "12263",
+      "name": "Schnitzer",
+      "marktwert": 2479457,
+      "position": "MF",
+      "mw_aenderung": 377131
     }
   ],
   "3458038": [
@@ -606,18 +627,18 @@
       "mw_aenderung": -81285
     },
     {
-      "id": "11512",
-      "name": "Capaldo",
-      "marktwert": 9531610,
-      "position": "ABW",
-      "mw_aenderung": -98467
-    },
-    {
       "id": "1954",
       "name": "Bernardo",
       "marktwert": 3693114,
       "position": "ABW",
       "mw_aenderung": 352709
+    },
+    {
+      "id": "7320",
+      "name": "Scheller",
+      "marktwert": 9848358,
+      "position": "ABW",
+      "mw_aenderung": 183079
     }
   ]
 }
