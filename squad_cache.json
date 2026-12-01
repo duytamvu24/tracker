@@ -613,13 +613,6 @@
       "mw_aenderung": 41443
     },
     {
-      "id": "11967",
-      "name": "Vieira",
-      "marktwert": 9425062,
-      "position": "MF",
-      "mw_aenderung": 85126
-    },
-    {
       "id": "9605",
       "name": "Grønbæk",
       "marktwert": 11988760,
@@ -646,6 +639,13 @@
       "marktwert": 23978834,
       "position": "ABW",
       "mw_aenderung": 261560
+    },
+    {
+      "id": "6319",
+      "name": "Honorat",
+      "marktwert": 5775433,
+      "position": "MF",
+      "mw_aenderung": 370620
     }
   ]
 }
