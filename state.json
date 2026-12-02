@@ -957,10 +957,18 @@
         "netto_transfer": 5868888.0,
         "netto_teamwert": 313558151.0,
         "max_gebot": 95899458.83
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 322757622.0,
+        "budget": -7474731.0,
+        "netto_transfer": 0.0,
+        "netto_teamwert": 315282891.0,
+        "max_gebot": 96568623.03
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 1269,
       "2": 827,
@@ -2035,10 +2043,18 @@
         "netto_transfer": 0.0,
         "netto_teamwert": 307566255.0,
         "max_gebot": 65839089.15
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 343362114.0,
+        "budget": -35557775.0,
+        "netto_transfer": 0.0,
+        "netto_teamwert": 307804339.0,
+        "max_gebot": 66017656.87
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 1275,
       "2": 1158,
@@ -3109,14 +3125,22 @@
       {
         "date": "2026-12-02",
         "teamwert": 268041045.0,
-        "budget": -2971082.0,
+        "budget": -2971087.0,
+        "netto_transfer": -5.0,
+        "netto_teamwert": 265069958.0,
+        "max_gebot": 84501999.14
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 269895340.0,
+        "budget": -2871087.0,
         "netto_transfer": 0.0,
-        "netto_teamwert": 265069963.0,
-        "max_gebot": 84502005.79
+        "netto_teamwert": 267024253.0,
+        "max_gebot": 85246916.49
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 863,
       "2": 827,
@@ -4191,10 +4215,18 @@
         "netto_transfer": 0.0,
         "netto_teamwert": 185465679.0,
         "max_gebot": 71239910.93
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 170267545.0,
+        "budget": 15079458.0,
+        "netto_transfer": 0.0,
+        "netto_teamwert": 185347003.0,
+        "max_gebot": 71267747.85
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 965,
       "2": 998,
@@ -5265,21 +5297,29 @@
       {
         "date": "2026-12-02",
         "teamwert": 358001082.0,
-        "budget": 14856700.0,
-        "netto_transfer": 11482823.0,
-        "netto_teamwert": 372857782.0,
-        "max_gebot": 132997057.06
+        "budget": 24543903.0,
+        "netto_transfer": 21170026.0,
+        "netto_teamwert": 382544985.0,
+        "max_gebot": 142684260.06
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 348704936.0,
+        "budget": 24643903.0,
+        "netto_transfer": 0.0,
+        "netto_teamwert": 373348839.0,
+        "max_gebot": 139716531.88
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
     "budget_abgleich": {
-      "date": "2026-12-02",
-      "geprueft_um": "2026-12-02T01:06:34.573767+01:00",
-      "echt": 14756700.0,
-      "tracker": 14856700.0,
+      "date": "2026-12-03",
+      "geprueft_um": "2026-12-02T23:58:17.629236+01:00",
+      "echt": 24543903.0,
+      "tracker": 24643903.0,
       "differenz": -100000.0
     },
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 969,
       "2": 975,
@@ -6354,10 +6394,18 @@
         "netto_transfer": 0.0,
         "netto_teamwert": 317103465.0,
         "max_gebot": 92792525.45
+      },
+      {
+        "date": "2026-12-03",
+        "teamwert": 331790256.0,
+        "budget": -11751618.0,
+        "netto_transfer": 0.0,
+        "netto_teamwert": 320038638.0,
+        "max_gebot": 93861132.54
       }
     ],
     "reset_threshold": "2026-08-07T20:49:42.064051+02:00",
-    "berechnet_um": "2026-12-02T01:06:34.573767+01:00",
+    "berechnet_um": "2026-12-02T23:58:17.629236+01:00",
     "spieltagspunkte": {
       "1": 757,
       "2": 1123,
