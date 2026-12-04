@@ -92,13 +92,6 @@
       "mw_aenderung": 60453
     },
     {
-      "id": "1961",
-      "name": "Gnabry",
-      "marktwert": 9466588,
-      "position": "MF",
-      "mw_aenderung": 299269
-    },
-    {
       "id": "3470",
       "name": "Caci",
       "marktwert": 18025555,
@@ -299,13 +292,6 @@
       "mw_aenderung": 80640
     },
     {
-      "id": "2195",
-      "name": "Dahmen",
-      "marktwert": 13841110,
-      "position": "TW",
-      "mw_aenderung": 97637
-    },
-    {
       "id": "1920",
       "name": "Guirassy",
       "marktwert": 34670219,
@@ -492,18 +478,18 @@
       "mw_aenderung": 352197
     },
     {
+      "id": "2195",
+      "name": "Dahmen",
+      "marktwert": 13841110,
+      "position": "TW",
+      "mw_aenderung": 97637
+    },
+    {
       "id": "12263",
       "name": "Schnitzer",
       "marktwert": 4163520,
       "position": "MF",
       "mw_aenderung": 233311
-    },
-    {
-      "id": "7684",
-      "name": "Aebischer",
-      "marktwert": 6265833,
-      "position": "MF",
-      "mw_aenderung": 111822
     },
     {
       "id": "7325",
@@ -641,18 +627,18 @@
       "mw_aenderung": 222634
     },
     {
-      "id": "6319",
-      "name": "Honorat",
-      "marktwert": 6732742,
-      "position": "MF",
-      "mw_aenderung": 274564
-    },
-    {
       "id": "10112",
       "name": "Jaquez",
       "marktwert": 4110793,
       "position": "ABW",
       "mw_aenderung": 391033
+    },
+    {
+      "id": "7723",
+      "name": "Querfeld",
+      "marktwert": 7686952,
+      "position": "ABW",
+      "mw_aenderung": 261306
     }
   ]
 }
