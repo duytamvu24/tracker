@@ -290,6 +290,20 @@
       "marktwert": 13459498,
       "position": "ABW",
       "mw_aenderung": 198539
+    },
+    {
+      "id": "3120",
+      "name": "Bischof",
+      "marktwert": 22600650,
+      "position": "MF",
+      "mw_aenderung": 271355
+    },
+    {
+      "id": "6668",
+      "name": "Minjae",
+      "marktwert": 13371814,
+      "position": "ABW",
+      "mw_aenderung": 228874
     }
   ],
   "3308384": [
@@ -483,6 +497,13 @@
       "marktwert": 2922009,
       "position": "ABW",
       "mw_aenderung": 85277
+    },
+    {
+      "id": "2714",
+      "name": "Beier",
+      "marktwert": 25004268,
+      "position": "ST",
+      "mw_aenderung": 121264
     }
   ],
   "3458038": [
