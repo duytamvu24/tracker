@@ -208,13 +208,6 @@
       "mw_aenderung": 56213
     },
     {
-      "id": "2887",
-      "name": "Dōan",
-      "marktwert": 12279660,
-      "position": "MF",
-      "mw_aenderung": -643630
-    },
-    {
       "id": "3069",
       "name": "Nmecha",
       "marktwert": 32333974,
@@ -585,13 +578,6 @@
       "mw_aenderung": 98563
     },
     {
-      "id": "2144",
-      "name": "Koch",
-      "marktwert": 25035157,
-      "position": "ABW",
-      "mw_aenderung": 141344
-    },
-    {
       "id": "10112",
       "name": "Jaquez",
       "marktwert": 4884877,
@@ -618,6 +604,13 @@
       "marktwert": 21450068,
       "position": "MF",
       "mw_aenderung": 56946
+    },
+    {
+      "id": "49",
+      "name": "Ginter",
+      "marktwert": 30266594,
+      "position": "ABW",
+      "mw_aenderung": 55334
     }
   ]
 }
