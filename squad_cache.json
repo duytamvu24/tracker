@@ -197,6 +197,13 @@
       "marktwert": 16081473,
       "position": "ST",
       "mw_aenderung": 54893
+    },
+    {
+      "id": "10122",
+      "name": "Gruber",
+      "marktwert": 9615395,
+      "position": "ABW",
+      "mw_aenderung": 368930
     }
   ],
   "3181707": [
@@ -483,6 +490,13 @@
       "marktwert": 25131323,
       "position": "ST",
       "mw_aenderung": 62393
+    },
+    {
+      "id": "2141",
+      "name": "Baku",
+      "marktwert": 19426132,
+      "position": "ABW",
+      "mw_aenderung": 33650
     }
   ],
   "3458038": [
@@ -590,13 +604,6 @@
       "marktwert": 21931639,
       "position": "MF",
       "mw_aenderung": 197966
-    },
-    {
-      "id": "11006",
-      "name": "Suzuki",
-      "marktwert": 21496187,
-      "position": "MF",
-      "mw_aenderung": 46119
     },
     {
       "id": "49",
