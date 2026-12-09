@@ -90,6 +90,13 @@
       "marktwert": 1973577,
       "position": "MF",
       "mw_aenderung": 282968
+    },
+    {
+      "id": "118",
+      "name": "Grifo",
+      "marktwert": 3846875,
+      "position": "MF",
+      "mw_aenderung": 432375
     }
   ],
   "3181699": [
@@ -197,6 +204,13 @@
       "marktwert": 10288805,
       "position": "ABW",
       "mw_aenderung": 273195
+    },
+    {
+      "id": "11161",
+      "name": "Machida",
+      "marktwert": 15321283,
+      "position": "ABW",
+      "mw_aenderung": 94421
     }
   ],
   "3181707": [
@@ -511,6 +525,13 @@
       "marktwert": 17202924,
       "position": "MF",
       "mw_aenderung": 249393
+    },
+    {
+      "id": "577",
+      "name": "Batz",
+      "marktwert": 9265791,
+      "position": "TW",
+      "mw_aenderung": 363722
     }
   ],
   "3458038": [
@@ -606,13 +627,6 @@
       "mw_aenderung": 372951
     },
     {
-      "id": "7723",
-      "name": "Querfeld",
-      "marktwert": 8796220,
-      "position": "ABW",
-      "mw_aenderung": 218890
-    },
-    {
       "id": "6081",
       "name": "Uzun",
       "marktwert": 22421755,
@@ -620,18 +634,18 @@
       "mw_aenderung": 251770
     },
     {
-      "id": "49",
-      "name": "Ginter",
-      "marktwert": 30488080,
-      "position": "ABW",
-      "mw_aenderung": 84169
-    },
-    {
       "id": "7717",
       "name": "Prass",
       "marktwert": 13792984,
       "position": "MF",
       "mw_aenderung": 151495
+    },
+    {
+      "id": "10134",
+      "name": "Schmetgens",
+      "marktwert": 3994563,
+      "position": "ABW",
+      "mw_aenderung": 266960
     }
   ]
 }
