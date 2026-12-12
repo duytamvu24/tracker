@@ -487,13 +487,6 @@
       "mw_aenderung": 56209
     },
     {
-      "id": "2172",
-      "name": "Führich",
-      "marktwert": 22518700,
-      "position": "MF",
-      "mw_aenderung": 20412
-    },
-    {
       "id": "608",
       "name": "Füllkrug",
       "marktwert": 27165027,
@@ -576,6 +569,20 @@
       "marktwert": 8671457,
       "position": "ABW",
       "mw_aenderung": 60978
+    },
+    {
+      "id": "2366",
+      "name": "Davies",
+      "marktwert": 20054814,
+      "position": "ABW",
+      "mw_aenderung": 115397
+    },
+    {
+      "id": "2783",
+      "name": "Tapsoba",
+      "marktwert": 26172193,
+      "position": "ABW",
+      "mw_aenderung": 62640
     }
   ]
 }
