@@ -269,6 +269,13 @@
       "marktwert": 6390550,
       "position": "ABW",
       "mw_aenderung": 138189
+    },
+    {
+      "id": "2300",
+      "name": "Stanišić",
+      "marktwert": 19194752,
+      "position": "ABW",
+      "mw_aenderung": 63503
     }
   ],
   "3308384": [
@@ -522,13 +529,6 @@
       "mw_aenderung": 56023
     },
     {
-      "id": "7158",
-      "name": "Undav",
-      "marktwert": 30332557,
-      "position": "ST",
-      "mw_aenderung": 9979
-    },
-    {
       "id": "9605",
       "name": "Grønbæk",
       "marktwert": 13797822,
@@ -576,6 +576,13 @@
       "marktwert": 26286206,
       "position": "ABW",
       "mw_aenderung": 55367
+    },
+    {
+      "id": "9224",
+      "name": "Zimmerschied",
+      "marktwert": 1733083,
+      "position": "MF",
+      "mw_aenderung": 43994
     }
   ]
 }
