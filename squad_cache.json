@@ -204,6 +204,13 @@
       "marktwert": 12008495,
       "position": "ABW",
       "mw_aenderung": 165128
+    },
+    {
+      "id": "15202",
+      "name": "Uno",
+      "marktwert": 4064069,
+      "position": "MF",
+      "mw_aenderung": 137696
     }
   ],
   "3181707": [
@@ -564,13 +571,6 @@
       "mw_aenderung": 70520
     },
     {
-      "id": "3279",
-      "name": "Vušković",
-      "marktwert": 10637884,
-      "position": "ABW",
-      "mw_aenderung": 163360
-    },
-    {
       "id": "9513",
       "name": "Hein",
       "marktwert": 15902038,
@@ -639,6 +639,13 @@
       "marktwert": 9835313,
       "position": "ABW",
       "mw_aenderung": 346574
+    },
+    {
+      "id": "3158",
+      "name": "Asllani",
+      "marktwert": 17116955,
+      "position": "ST",
+      "mw_aenderung": 185380
     }
   ]
 }
