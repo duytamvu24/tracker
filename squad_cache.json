@@ -3,386 +3,344 @@
     {
       "id": "8227",
       "name": "Vandevoordt",
-      "marktwert": 22233054,
+      "marktwert": 22248859,
       "position": "TW",
-      "mw_aenderung": 28186
+      "mw_aenderung": 15805
     },
     {
       "id": "6061",
       "name": "Maza",
-      "marktwert": 36128301,
+      "marktwert": 36203344,
       "position": "MF",
-      "mw_aenderung": 82184
+      "mw_aenderung": 75043
     },
     {
       "id": "6080",
       "name": "Pavlović",
-      "marktwert": 40289634,
+      "marktwert": 40243501,
       "position": "MF",
-      "mw_aenderung": 44610
+      "mw_aenderung": -46133
     },
     {
       "id": "7963",
       "name": "Quansah",
-      "marktwert": 24060072,
+      "marktwert": 24189069,
       "position": "ABW",
-      "mw_aenderung": 143183
+      "mw_aenderung": 128997
     },
     {
       "id": "2746",
       "name": "Schick",
-      "marktwert": 35828421,
+      "marktwert": 35921359,
       "position": "ST",
-      "mw_aenderung": 96871
+      "mw_aenderung": 92938
     },
     {
       "id": "2687",
       "name": "Nkunku",
-      "marktwert": 30274870,
+      "marktwert": 29875546,
       "position": "ST",
-      "mw_aenderung": -76773
+      "mw_aenderung": -399324
     },
     {
       "id": "2275",
       "name": "Baumgartner",
-      "marktwert": 17089394,
+      "marktwert": 17198354,
       "position": "MF",
-      "mw_aenderung": 112356
+      "mw_aenderung": 108960
     },
     {
       "id": "8292",
       "name": "Castañeda",
-      "marktwert": 16336002,
+      "marktwert": 16372036,
       "position": "MF",
-      "mw_aenderung": 27267
+      "mw_aenderung": 36034
     },
     {
       "id": "7737",
       "name": "Veerman",
-      "marktwert": 20991112,
+      "marktwert": 21208714,
       "position": "MF",
-      "mw_aenderung": 227055
+      "mw_aenderung": 217602
     },
     {
       "id": "7215",
       "name": "Makengo",
-      "marktwert": 21305066,
+      "marktwert": 21329925,
       "position": "ABW",
-      "mw_aenderung": 25358
+      "mw_aenderung": 24859
     },
     {
       "id": "3470",
       "name": "Caci",
-      "marktwert": 19559544,
+      "marktwert": 19677158,
       "position": "ABW",
-      "mw_aenderung": 128803
+      "mw_aenderung": 117614
     },
     {
       "id": "118",
       "name": "Grifo",
-      "marktwert": 6562995,
+      "marktwert": 6737543,
       "position": "MF",
-      "mw_aenderung": 188344
+      "mw_aenderung": 174548
     },
     {
       "id": "3089",
       "name": "Ito",
-      "marktwert": 6600094,
+      "marktwert": 6488284,
       "position": "ABW",
-      "mw_aenderung": 8933
+      "mw_aenderung": -111810
     },
     {
       "id": "7750",
       "name": "Hranác",
-      "marktwert": 2477327,
+      "marktwert": 2800205,
       "position": "ABW",
-      "mw_aenderung": 364211
+      "mw_aenderung": 322878
+    },
+    {
+      "id": "849",
+      "name": "Kleindienst",
+      "marktwert": 6590891,
+      "position": "ST",
+      "mw_aenderung": 86822
     }
   ],
   "3181699": [
     {
       "id": "15199",
       "name": "Moreira",
-      "marktwert": 21311172,
+      "marktwert": 21498477,
       "position": "ST",
-      "mw_aenderung": 217990
+      "mw_aenderung": 187305
     },
     {
       "id": "7676",
       "name": "Rieder",
-      "marktwert": 26978508,
+      "marktwert": 27097140,
       "position": "MF",
-      "mw_aenderung": 122230
+      "mw_aenderung": 118632
     },
     {
       "id": "1664",
       "name": "Mittelstädt",
-      "marktwert": 33509863,
+      "marktwert": 33551531,
       "position": "ABW",
-      "mw_aenderung": 46355
+      "mw_aenderung": 41668
     },
     {
       "id": "1704",
       "name": "Anton",
-      "marktwert": 36995127,
+      "marktwert": 36998786,
       "position": "ABW",
-      "mw_aenderung": 1391
+      "mw_aenderung": 3659
     },
     {
       "id": "15211",
       "name": "Gadou",
-      "marktwert": 26382359,
+      "marktwert": 26426427,
       "position": "ABW",
-      "mw_aenderung": 48639
+      "mw_aenderung": 44068
     },
     {
       "id": "1991",
       "name": "Upamecano",
-      "marktwert": 34823641,
+      "marktwert": 34876073,
       "position": "ABW",
-      "mw_aenderung": 53087
-    },
-    {
-      "id": "1671",
-      "name": "Prömel",
-      "marktwert": 14071034,
-      "position": "MF",
-      "mw_aenderung": -626038
+      "mw_aenderung": 52432
     },
     {
       "id": "1590",
       "name": "Zentner",
-      "marktwert": 11512851,
+      "marktwert": 11546792,
       "position": "TW",
-      "mw_aenderung": 56418
-    },
-    {
-      "id": "173",
-      "name": "Tah",
-      "marktwert": 31637995,
-      "position": "ABW",
-      "mw_aenderung": 34773
-    },
-    {
-      "id": "18550",
-      "name": "Codjo-Evora",
-      "marktwert": 8039429,
-      "position": "ST",
-      "mw_aenderung": 92877
+      "mw_aenderung": 33941
     },
     {
       "id": "10004",
       "name": "Ebnoutalib",
-      "marktwert": 26142968,
+      "marktwert": 26224424,
       "position": "ST",
-      "mw_aenderung": 92075
+      "mw_aenderung": 81456
     },
     {
       "id": "3183",
       "name": "Kade",
-      "marktwert": 17116247,
+      "marktwert": 17281878,
       "position": "ST",
-      "mw_aenderung": 173656
-    },
-    {
-      "id": "10122",
-      "name": "Gruber",
-      "marktwert": 12001384,
-      "position": "ABW",
-      "mw_aenderung": 120315
+      "mw_aenderung": 165631
     },
     {
       "id": "11161",
       "name": "Machida",
-      "marktwert": 16251249,
+      "marktwert": 16353192,
       "position": "ABW",
-      "mw_aenderung": 124077
+      "mw_aenderung": 101943
     },
     {
       "id": "9754",
       "name": "Bah",
-      "marktwert": 12277078,
+      "marktwert": 12390619,
       "position": "ABW",
-      "mw_aenderung": 127442
+      "mw_aenderung": 113541
     },
     {
       "id": "15202",
       "name": "Uno",
-      "marktwert": 4304760,
+      "marktwert": 4374385,
       "position": "MF",
-      "mw_aenderung": 107006
+      "mw_aenderung": 69625
     },
     {
       "id": "7721",
       "name": "Grüll",
-      "marktwert": 20898255,
+      "marktwert": 20955638,
       "position": "MF",
-      "mw_aenderung": 72605
+      "mw_aenderung": 57383
     }
   ],
   "3181707": [
     {
-      "id": "3019",
-      "name": "Atubolu",
-      "marktwert": 16475826,
-      "position": "TW",
-      "mw_aenderung": 28384
-    },
-    {
       "id": "2255",
       "name": "Burkardt",
-      "marktwert": 29914449,
+      "marktwert": 29936835,
       "position": "ST",
-      "mw_aenderung": 31621
+      "mw_aenderung": 22386
     },
     {
       "id": "8274",
       "name": "El Mala",
-      "marktwert": 24059581,
+      "marktwert": 24255584,
       "position": "MF",
-      "mw_aenderung": 209537
+      "mw_aenderung": 196003
     },
     {
       "id": "2694",
       "name": "Stiller",
-      "marktwert": 24779243,
+      "marktwert": 24884467,
       "position": "MF",
-      "mw_aenderung": 125500
+      "mw_aenderung": 105224
     },
     {
       "id": "6148",
       "name": "Pinckert",
-      "marktwert": 11544822,
+      "marktwert": 11651608,
       "position": "ABW",
-      "mw_aenderung": 122945
+      "mw_aenderung": 106786
     },
     {
       "id": "1920",
       "name": "Guirassy",
-      "marktwert": 35655930,
+      "marktwert": 35713792,
       "position": "ST",
-      "mw_aenderung": 61106
+      "mw_aenderung": 57862
     },
     {
       "id": "3350",
       "name": "Keidel",
-      "marktwert": 14903679,
+      "marktwert": 15007883,
       "position": "ABW",
-      "mw_aenderung": 110847
+      "mw_aenderung": 104204
     },
     {
       "id": "2247",
       "name": "Sosa",
-      "marktwert": 15080617,
+      "marktwert": 15211625,
       "position": "ABW",
-      "mw_aenderung": 141227
+      "mw_aenderung": 131008
     },
     {
       "id": "3120",
       "name": "Bischof",
-      "marktwert": 25446343,
+      "marktwert": 25526783,
       "position": "MF",
-      "mw_aenderung": 86608
+      "mw_aenderung": 80440
     },
     {
       "id": "6668",
       "name": "Minjae",
-      "marktwert": 15462807,
+      "marktwert": 15534341,
       "position": "ABW",
-      "mw_aenderung": 84986
-    },
-    {
-      "id": "1540",
-      "name": "Da Costa",
-      "marktwert": 7029464,
-      "position": "ABW",
-      "mw_aenderung": 158437
+      "mw_aenderung": 71534
     },
     {
       "id": "2300",
       "name": "Stanišić",
-      "marktwert": 19454285,
+      "marktwert": 19522722,
       "position": "ABW",
-      "mw_aenderung": 62046
+      "mw_aenderung": 68437
     },
     {
       "id": "2702",
       "name": "Martel",
-      "marktwert": 4899591,
+      "marktwert": 4918397,
       "position": "MF",
-      "mw_aenderung": 84110
-    },
-    {
-      "id": "10916",
-      "name": "Ayhan",
-      "marktwert": 4685114,
-      "position": "ABW",
-      "mw_aenderung": 174440
+      "mw_aenderung": 18806
     },
     {
       "id": "417",
       "name": "Zieler",
-      "marktwert": 2108793,
+      "marktwert": 2367488,
       "position": "TW",
-      "mw_aenderung": 293035
+      "mw_aenderung": 258695
     }
   ],
   "3308384": [
     {
       "id": "2749",
       "name": "Tigges",
-      "marktwert": 4795051,
+      "marktwert": 4700530,
       "position": "ST",
-      "mw_aenderung": -39209
+      "mw_aenderung": -94521
     },
     {
       "id": "1685",
       "name": "Kimmich",
-      "marktwert": 53331577,
+      "marktwert": 53334024,
       "position": "MF",
-      "mw_aenderung": 2280
+      "mw_aenderung": 2447
     },
     {
       "id": "1996",
       "name": "Friedl",
-      "marktwert": 16961791,
+      "marktwert": 16354753,
       "position": "ABW",
-      "mw_aenderung": -655140
+      "mw_aenderung": -607038
     },
     {
       "id": "17309",
       "name": "Nwaneri",
-      "marktwert": 4054500,
+      "marktwert": 3939812,
       "position": "MF",
-      "mw_aenderung": -123231
+      "mw_aenderung": -114688
     },
     {
       "id": "11099",
       "name": "Bellingham",
-      "marktwert": 22333049,
+      "marktwert": 22452434,
       "position": "MF",
-      "mw_aenderung": 127553
+      "mw_aenderung": 119385
     },
     {
       "id": "2201",
       "name": "Maina",
-      "marktwert": 7959021,
+      "marktwert": 7968016,
       "position": "ST",
-      "mw_aenderung": -26803
+      "mw_aenderung": 8995
     },
     {
       "id": "7282",
       "name": "Deman",
-      "marktwert": 8216536,
+      "marktwert": 7856944,
       "position": "ABW",
-      "mw_aenderung": -363721
+      "mw_aenderung": -359592
     },
     {
       "id": "1873",
       "name": "Kobel",
-      "marktwert": 16593326,
+      "marktwert": 16021048,
       "position": "TW",
-      "mw_aenderung": -557549
+      "mw_aenderung": -572278
     },
     {
       "id": "157",
@@ -394,9 +352,9 @@
     {
       "id": "10115",
       "name": "Svensson",
-      "marktwert": 18517845,
+      "marktwert": 17971773,
       "position": "ABW",
-      "mw_aenderung": -577613
+      "mw_aenderung": -546072
     },
     {
       "id": "1745",
@@ -410,242 +368,172 @@
     {
       "id": "8329",
       "name": "Olise",
-      "marktwert": 66586840,
+      "marktwert": 66605791,
       "position": "MF",
-      "mw_aenderung": 19636
+      "mw_aenderung": 18951
     },
     {
       "id": "2522",
       "name": "Raum",
-      "marktwert": 33355324,
+      "marktwert": 33391437,
       "position": "ABW",
-      "mw_aenderung": 43483
+      "mw_aenderung": 36113
     },
     {
       "id": "2383",
       "name": "Schlotterbeck",
-      "marktwert": 33643037,
+      "marktwert": 33696184,
       "position": "ABW",
-      "mw_aenderung": 62383
+      "mw_aenderung": 53147
     },
     {
       "id": "1246",
       "name": "Orban",
-      "marktwert": 32539435,
+      "marktwert": 32569270,
       "position": "ABW",
-      "mw_aenderung": 36314
+      "mw_aenderung": 29835
     },
     {
       "id": "3543",
       "name": "Brown",
-      "marktwert": 25307458,
+      "marktwert": 25380693,
       "position": "ABW",
-      "mw_aenderung": 87085
+      "mw_aenderung": 73235
     },
     {
       "id": "9507",
       "name": "Nusa",
-      "marktwert": 36097617,
+      "marktwert": 36198719,
       "position": "MF",
-      "mw_aenderung": 108469
+      "mw_aenderung": 101102
     },
     {
       "id": "11675",
       "name": "Díaz",
-      "marktwert": 44832232,
+      "marktwert": 44879319,
       "position": "ST",
-      "mw_aenderung": 58579
-    },
-    {
-      "id": "1809",
-      "name": "Wolf",
-      "marktwert": 10653978,
-      "position": "MF",
-      "mw_aenderung": 78509
-    },
-    {
-      "id": "3304",
-      "name": "Matanović",
-      "marktwert": 29585536,
-      "position": "ST",
-      "mw_aenderung": 83941
-    },
-    {
-      "id": "16369",
-      "name": "Onyedika",
-      "marktwert": 12732170,
-      "position": "MF",
-      "mw_aenderung": 46267
+      "mw_aenderung": 47087
     },
     {
       "id": "11956",
       "name": "Fernández",
-      "marktwert": 18849620,
+      "marktwert": 19000612,
       "position": "MF",
-      "mw_aenderung": 172038
+      "mw_aenderung": 150992
     },
     {
       "id": "577",
       "name": "Batz",
-      "marktwert": 10947939,
+      "marktwert": 11033851,
       "position": "TW",
-      "mw_aenderung": 101092
+      "mw_aenderung": 85912
     },
     {
       "id": "6183",
       "name": "Futkeu",
-      "marktwert": 7035232,
+      "marktwert": 7391273,
       "position": "ST",
-      "mw_aenderung": 383543
-    },
-    {
-      "id": "7283",
-      "name": "Brackelmann",
-      "marktwert": 11204537,
-      "position": "ABW",
-      "mw_aenderung": 133294
+      "mw_aenderung": 356041
     },
     {
       "id": "3471",
       "name": "Hložek",
-      "marktwert": 7670320,
+      "marktwert": 8031816,
       "position": "ST",
-      "mw_aenderung": 365164
-    },
-    {
-      "id": "2279",
-      "name": "Rönnow",
-      "marktwert": 12063362,
-      "position": "TW",
-      "mw_aenderung": 70194
-    },
-    {
-      "id": "2661",
-      "name": "Diaby",
-      "marktwert": 19879184,
-      "position": "ST",
-      "mw_aenderung": 178474
+      "mw_aenderung": 361496
     }
   ],
   "3458038": [
     {
       "id": "4199",
       "name": "García",
-      "marktwert": 42211268,
+      "marktwert": 42287743,
       "position": "MF",
-      "mw_aenderung": 82256
+      "mw_aenderung": 76475
     },
     {
       "id": "1639",
       "name": "Amiri",
-      "marktwert": 28672780,
+      "marktwert": 28725132,
       "position": "MF",
-      "mw_aenderung": 42283
+      "mw_aenderung": 52352
     },
     {
       "id": "3759",
       "name": "Gutiérrez",
-      "marktwert": 30229771,
+      "marktwert": 30288921,
       "position": "ABW",
-      "mw_aenderung": 67109
+      "mw_aenderung": 59150
     },
     {
       "id": "4596",
       "name": "Gruda",
-      "marktwert": 26459812,
+      "marktwert": 26565119,
       "position": "MF",
-      "mw_aenderung": 109618
-    },
-    {
-      "id": "7277",
-      "name": "Chaïbi",
-      "marktwert": 17245809,
-      "position": "MF",
-      "mw_aenderung": 134469
+      "mw_aenderung": 105307
     },
     {
       "id": "10789",
       "name": "Karl",
-      "marktwert": 22474294,
+      "marktwert": 22514653,
       "position": "MF",
-      "mw_aenderung": 45248
+      "mw_aenderung": 40359
     },
     {
       "id": "9513",
       "name": "Hein",
-      "marktwert": 15964293,
+      "marktwert": 15975681,
       "position": "TW",
-      "mw_aenderung": 21813
+      "mw_aenderung": 11388
     },
     {
       "id": "9605",
       "name": "Grønbæk",
-      "marktwert": 14415338,
+      "marktwert": 14532257,
       "position": "MF",
-      "mw_aenderung": 136951
-    },
-    {
-      "id": "6081",
-      "name": "Uzun",
-      "marktwert": 24375569,
-      "position": "MF",
-      "mw_aenderung": 173509
+      "mw_aenderung": 116919
     },
     {
       "id": "7717",
       "name": "Prass",
-      "marktwert": 15359791,
+      "marktwert": 15477232,
       "position": "MF",
-      "mw_aenderung": 141194
+      "mw_aenderung": 117441
     },
     {
       "id": "2366",
       "name": "Davies",
-      "marktwert": 20675502,
+      "marktwert": 20790955,
       "position": "ABW",
-      "mw_aenderung": 92764
+      "mw_aenderung": 115453
     },
     {
       "id": "2783",
       "name": "Tapsoba",
-      "marktwert": 26587842,
+      "marktwert": 26653221,
       "position": "ABW",
-      "mw_aenderung": 72213
-    },
-    {
-      "id": "9698",
-      "name": "Fábio Silva",
-      "marktwert": 14930202,
-      "position": "ST",
-      "mw_aenderung": 205195
+      "mw_aenderung": 65379
     },
     {
       "id": "493",
       "name": "Gregoritsch",
-      "marktwert": 20307707,
+      "marktwert": 20398897,
       "position": "ST",
-      "mw_aenderung": 103169
+      "mw_aenderung": 91190
     },
     {
       "id": "11186",
       "name": "Maluze",
-      "marktwert": 8511310,
+      "marktwert": 8856286,
       "position": "ABW",
-      "mw_aenderung": 372640
-    },
-    {
-      "id": "2006",
-      "name": "Posch",
-      "marktwert": 10407754,
-      "position": "ABW",
-      "mw_aenderung": 222967
+      "mw_aenderung": 344976
     },
     {
       "id": "3158",
       "name": "Asllani",
-      "marktwert": 17511744,
+      "marktwert": 17705941,
       "position": "ST",
-      "mw_aenderung": 199873
+      "mw_aenderung": 194197
     }
   ]
 }
