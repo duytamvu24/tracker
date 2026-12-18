@@ -211,6 +211,13 @@
       "marktwert": 4304760,
       "position": "MF",
       "mw_aenderung": 107006
+    },
+    {
+      "id": "7721",
+      "name": "Grüll",
+      "marktwert": 20898255,
+      "position": "MF",
+      "mw_aenderung": 72605
     }
   ],
   "3181707": [
@@ -511,6 +518,13 @@
       "marktwert": 12063362,
       "position": "TW",
       "mw_aenderung": 70194
+    },
+    {
+      "id": "2661",
+      "name": "Diaby",
+      "marktwert": 19879184,
+      "position": "ST",
+      "mw_aenderung": 178474
     }
   ],
   "3458038": [
