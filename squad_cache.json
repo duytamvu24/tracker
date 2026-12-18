@@ -313,13 +313,6 @@
       "mw_aenderung": 174440
     },
     {
-      "id": "15283",
-      "name": "Adeline",
-      "marktwert": 6956278,
-      "position": "MF",
-      "mw_aenderung": -64938
-    },
-    {
       "id": "417",
       "name": "Zieler",
       "marktwert": 2108793,
@@ -464,13 +457,6 @@
       "mw_aenderung": 78509
     },
     {
-      "id": "2863",
-      "name": "Knauff",
-      "marktwert": 10837971,
-      "position": "MF",
-      "mw_aenderung": 126039
-    },
-    {
       "id": "3304",
       "name": "Matanović",
       "marktwert": 29585536,
@@ -506,13 +492,6 @@
       "mw_aenderung": 383543
     },
     {
-      "id": "12341",
-      "name": "Ribeiro",
-      "marktwert": 2204433,
-      "position": "ST",
-      "mw_aenderung": 132
-    },
-    {
       "id": "7283",
       "name": "Brackelmann",
       "marktwert": 11204537,
@@ -525,6 +504,13 @@
       "marktwert": 7670320,
       "position": "ST",
       "mw_aenderung": 365164
+    },
+    {
+      "id": "2279",
+      "name": "Rönnow",
+      "marktwert": 12063362,
+      "position": "TW",
+      "mw_aenderung": 70194
     }
   ],
   "3458038": [
