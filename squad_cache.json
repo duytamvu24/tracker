@@ -317,6 +317,13 @@
       "marktwert": 630001,
       "position": "ABW",
       "mw_aenderung": 121479
+    },
+    {
+      "id": "2148",
+      "name": "Meyer",
+      "marktwert": 4127116,
+      "position": "TW",
+      "mw_aenderung": 214295
     }
   ]
 }
