@@ -102,7 +102,9 @@ def login_and_get_all_squads() -> None:
     league_id = kt.get_league_id(headers)
     managers = kt.get_managers(league_id, headers)  # liefert manager_id, name, teamwert (Dashboard)
 
-    cache = load_squad_cache()
+    # Nur Manager behalten, die noch in der Liga sind
+    aktive = {m["manager_id"] for m in managers}
+    cache = {mid: k for mid, k in load_squad_cache().items() if mid in aktive}
     for m in managers:
         manager_id = m["manager_id"]
         spieler = get_squad(league_id, manager_id, headers)

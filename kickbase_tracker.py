@@ -76,9 +76,9 @@ CONFIG_FILE = "config.json"
 # Key = manager_id (wird beim ersten Lauf ausgegeben, dann hier ergänzen).
 # Fällt ein manager_id hier nicht rein, wird DEFAULT_START_BUDGET verwendet.
 STARTBUDGETS = {
-    # "abc123managerid": 50_000_000,
+    # "abc123managerid": 30_000_000,
 }
-DEFAULT_START_BUDGET = 50_000_000
+DEFAULT_START_BUDGET = 30_000_000   # seit dem Winterreset am 27.12.2026 (vorher 50 Mio)
 
 # Korrigierte Startbudgets fuer die LAUFENDE Saison (nach dem Reset).
 # Diese Werte ueberschreiben das beim Reset geschaetzte start_budget in state.json.
@@ -581,6 +581,50 @@ def recompute_history(history: list, start_budget: float, store: dict,
 # 4) HAUPTABLAUF
 # ---------------------------------------------------------------------------
 
+def markiere_ausgeschiedene(state: dict, aktive: set[str], jetzt_iso: str) -> None:
+    """Manager, die nicht mehr in der Liga sind, aus allen Ansichten nehmen.
+
+    Tracker, Cockpit und Analysen zeigen nur Manager mit "history". Die alten
+    Werte bleiben unter "history_alt" erhalten, geloescht wird nichts."""
+    if not aktive:
+        return
+    for manager_id, m in state.items():
+        if manager_id in aktive:
+            m.pop("ausgeschieden", None)
+        elif m.get("history"):
+            m["history_alt"] = m["history"]
+            m["history"] = []
+            m["ausgeschieden"] = jetzt_iso
+            print(f"[{m.get('name')}] nicht mehr in der Liga -> ausgeblendet.")
+
+
+def kaderwert_beim_reset(league_id: str, manager_id: str, headers: dict, store: dict,
+                         reset_iso: str, teamwert: float) -> float:
+    """Wert des ausgelosten Startkaders: aktueller Teamwert ohne seitdem gekaufte,
+    plus seitdem verkaufte Startspieler. Marktwerte aendern sich nur gegen 22 Uhr,
+    am Reset-Tag selbst ist das Ergebnis also praktisch exakt."""
+    schwelle = _berlin(reset_iso)
+    seitdem = sorted((t for t in store.get(manager_id, {}).values()
+                      if not t.get("excluded") and _berlin(t["dt"]) > schwelle), key=lambda t: t["dt"])
+    if not seitdem:
+        return teamwert
+    url = f"https://api.kickbase.com/v4/leagues/{league_id}/managers/{manager_id}/squad"
+    r = requests.get(url, headers=headers, timeout=20)
+    r.raise_for_status()
+    mw = {str(p.get("pi")): p["mv"] for p in r.json().get("it", [])}
+    gekauft: dict[str, float] = {}
+    wert = teamwert
+    for t in seitdem:
+        pid = str(t.get("pi") or t["pn"])
+        if t["tty"] == 1:
+            gekauft[pid] = mw.get(pid, t["trp"])
+        elif pid in gekauft:
+            del gekauft[pid]           # gekauft und wieder verkauft: gehoerte nie zum Startkader
+        else:
+            wert += t["trp"]           # Startspieler verkauft
+    return wert - sum(gekauft.values())
+
+
 def run_for_day(target_day: str) -> pd.DataFrame:
     print("Login bei Kickbase ...")
     token = login(KICKBASE_EMAIL, KICKBASE_PASSWORD)
@@ -604,6 +648,13 @@ def run_for_day(target_day: str) -> pd.DataFrame:
     jetzt = pd.Timestamp.now(tz="Europe/Berlin")
     jetzt_iso = jetzt.isoformat()
     gutschriften = lade_spieltag_gutschriften(headers)
+
+    # Zeitpunkt des Resets: "reset_zeit" aus config.json (Berlin-Zeit), sonst jetzt.
+    # Alle Transfers danach zaehlen schon zur neuen Runde - auch wenn der Tracker
+    # erst spaeter laeuft.
+    reset_iso = _berlin(config["reset_zeit"]).isoformat() if config.get("reset_zeit") else jetzt_iso
+
+    markiere_ausgeschiedene(state, {m["manager_id"] for m in managers}, jetzt_iso)
 
     zeilen = []
 
@@ -629,116 +680,105 @@ def run_for_day(target_day: str) -> pd.DataFrame:
         history = state[manager_id]["history"]
 
         if after_reset:
-            # Beobachtung/Hypothese: Liegt der zufaellig ausgeloste Startkader
-            # UNTER dem Zielwert (SQUAD_TARGET, standardmaessig 100 Mio), wird
-            # der Fehlbetrag automatisch aufs Budget draufgelegt (Ausgleich auf
-            # insgesamt 150 Mio bei 50 Mio Startbudget). Liegt der Kader DARUEBER,
-            # bleibt es beim normalen, gewaehlten Startbudget (kein Abzug).
-            # ACHTUNG: In der Saison 2026/27 lag diese Hypothese bei Duy Tam und
-            # Dragontrieu daneben (beide bekamen 50 Mio, real waren es mehr).
-            # -> nach jedem Reset echte Startbudgets pruefen und ggf. in
-            #    START_BUDGET_OVERRIDES eintragen.
-            fehlbetrag = max(0.0, SQUAD_TARGET - teamwert)
+            # Liegt der zufaellig ausgeloste Startkader UNTER dem Zielwert
+            # (SQUAD_TARGET, 100 Mio), legt Kickbase den Fehlbetrag aufs Budget
+            # drauf. Liegt er darueber, bleibt es beim gewaehlten Startbudget.
+            # Entscheidend ist der Kaderwert BEIM Reset - Transfers, die seitdem
+            # schon gelaufen sind, werden deshalb herausgerechnet.
+            kader_reset = kaderwert_beim_reset(league_id, manager_id, headers, transfers_store,
+                                               reset_iso, teamwert)
+            fehlbetrag = max(0.0, SQUAD_TARGET - kader_reset)
             budget = start_budget + fehlbetrag
-            day_result = compute_day(prev_budget=budget, teamwert=teamwert, netto_transfer=0.0)
-            # compute_day addiert LOGIN_BONUS, den wollen wir beim Reset selbst nicht:
-            day_result["budget"] = round(budget, 2)
-            day_result["netto_teamwert"] = round(teamwert + budget, 2)
-            basis = teamwert + min(budget, 0)
-            day_result["max_gebot"] = round(budget + MINUS_GRENZE * basis, 2)
-            day_result["date"] = target_day
 
-            state[manager_id]["history"] = [day_result]
             alte_schwelle = state[manager_id].get("reset_threshold")
             perioden = state[manager_id].setdefault(
                 "perioden", [{"start": alte_schwelle, "art": "saison"}] if alte_schwelle else [])
-            perioden.append({"start": jetzt_iso, "art": reset_art})
-            state[manager_id]["reset_threshold"] = jetzt_iso
-            state[manager_id]["start_budget"] = budget  # tatsaechlicher (ggf. aufgestockter) Wert merken
-            state[manager_id]["teamwert_bei_reset"] = teamwert  # fuer spaetere Pruefung der Reset-Regel
-            if fehlbetrag > 0:
-                print(f"[{name}] RESET: Teamwert {teamwert:,.0f} € < {SQUAD_TARGET:,.0f} € -> "
-                      f"Fehlbetrag {fehlbetrag:,.0f} € aufs Budget draufgelegt. "
-                      f"Budget = {budget:,.0f} €, Schwelle = {jetzt_iso}")
-            else:
-                print(f"[{name}] RESET: Teamwert {teamwert:,.0f} € >= {SQUAD_TARGET:,.0f} € -> "
-                      f"normales Startbudget = {budget:,.0f} €, Schwelle = {jetzt_iso}")
+            perioden.append({"start": reset_iso, "art": reset_art})
+            state[manager_id]["reset_threshold"] = reset_iso
+            state[manager_id]["start_budget"] = budget  # tatsaechlicher (ggf. aufgestockter) Wert
+            state[manager_id]["teamwert_bei_reset"] = kader_reset  # fuer spaetere Pruefung der Reset-Regel
+            # Neue Kette ab dem Reset-Tag; die Budgets rechnet der normale Ablauf unten.
+            history = [{"date": _tag_von(reset_iso), "teamwert": teamwert}]
+            state[manager_id]["history"] = history
+            print(f"[{name}] RESET: Startkader {kader_reset:,.0f} €, Startbudget {start_budget:,.0f} € "
+                  f"+ Ausgleich {fehlbetrag:,.0f} € = {budget:,.0f} €, Schwelle = {reset_iso}")
+
+        reset_threshold = state[manager_id].get("reset_threshold")
+
+        # Korrigiertes Startbudget (aus Abgleich mit der App) uebernehmen
+        if manager_id in START_BUDGET_OVERRIDES:
+            korrigiert = float(START_BUDGET_OVERRIDES[manager_id])
+            alt = state[manager_id].get("start_budget")
+            if alt is None or abs(alt - korrigiert) > 0.01:
+                print(f"[{name}] Startbudget korrigiert: {alt or 0:,.0f} € -> {korrigiert:,.0f} €")
+                state[manager_id]["start_budget"] = korrigiert
+
+        effektives_start_budget = state[manager_id].get("start_budget", start_budget)
+
+        # Fehlende Tage (Skript nicht gelaufen) bzw. den heutigen Tag als
+        # Eintrag anlegen. Die Budget-Werte werden danach ohnehin komplett
+        # neu berechnet, hier geht es nur um die Tages-Eintraege + Teamwert.
+        if history and history[-1]["date"] == target_day:
+            history[-1]["teamwert"] = teamwert  # offener Tag -> aktuellen Teamwert nehmen
         else:
-            reset_threshold = state[manager_id].get("reset_threshold")
-
-            # Korrigiertes Startbudget (aus Abgleich mit der App) uebernehmen
-            if manager_id in START_BUDGET_OVERRIDES:
-                korrigiert = float(START_BUDGET_OVERRIDES[manager_id])
-                alt = state[manager_id].get("start_budget")
-                if alt is None or abs(alt - korrigiert) > 0.01:
-                    print(f"[{name}] Startbudget korrigiert: {alt or 0:,.0f} € -> {korrigiert:,.0f} €")
-                    state[manager_id]["start_budget"] = korrigiert
-
-            effektives_start_budget = state[manager_id].get("start_budget", start_budget)
-
-            # Fehlende Tage (Skript nicht gelaufen) bzw. den heutigen Tag als
-            # Eintrag anlegen. Die Budget-Werte werden danach ohnehin komplett
-            # neu berechnet, hier geht es nur um die Tages-Eintraege + Teamwert.
-            if history and history[-1]["date"] == target_day:
-                history[-1]["teamwert"] = teamwert  # offener Tag -> aktuellen Teamwert nehmen
+            if history:
+                letzter_tag = pd.to_datetime(history[-1]["date"])
+                nachzuholende_tage = pd.date_range(
+                    start=letzter_tag + pd.Timedelta(days=1),
+                    end=target_day,
+                )
             else:
-                if history:
-                    letzter_tag = pd.to_datetime(history[-1]["date"])
-                    nachzuholende_tage = pd.date_range(
-                        start=letzter_tag + pd.Timedelta(days=1),
-                        end=target_day,
-                    )
-                else:
-                    nachzuholende_tage = pd.to_datetime([target_day])
+                nachzuholende_tage = pd.to_datetime([target_day])
 
-                if len(nachzuholende_tage) > 1:
-                    print(f"[{name}] Hole {len(nachzuholende_tage) - 1} übersprungene(n) Tag(e) nach "
-                          f"({nachzuholende_tage[0].date()} bis {nachzuholende_tage[-2].date()}).")
+            if len(nachzuholende_tage) > 1:
+                print(f"[{name}] Hole {len(nachzuholende_tage) - 1} übersprungene(n) Tag(e) nach "
+                      f"({nachzuholende_tage[0].date()} bis {nachzuholende_tage[-2].date()}).")
 
-                for tag_ts in nachzuholende_tage:
-                    # Fuer uebersprungene Vergangenheits-Tage ist der ECHTE historische
-                    # Teamwert nicht mehr abrufbar -> aktueller Wert als Naeherung
-                    # (betrifft nur Netto-Teamwert/Max-Gebot, nicht die Budget-Kette).
-                    history.append({"date": tag_ts.date().isoformat(), "teamwert": teamwert})
+            for tag_ts in nachzuholende_tage:
+                # Fuer uebersprungene Vergangenheits-Tage ist der ECHTE historische
+                # Teamwert nicht mehr abrufbar -> aktueller Wert als Naeherung
+                # (betrifft nur Netto-Teamwert/Max-Gebot, nicht die Budget-Kette).
+                history.append({"date": tag_ts.date().isoformat(), "teamwert": teamwert})
 
-            # Punkteprämie: Spieltagspunkte von der API holen und dauerhaft
-            # speichern (faellt der Abruf aus, gilt der zuletzt gespeicherte Stand).
-            punkte = state[manager_id].setdefault("spieltagspunkte", {})
-            frisch = lade_spieltagspunkte(league_id, manager_id, headers)
-            if frisch:
-                punkte.update({str(d): p for d, p in frisch.items()})
-            praemien = berechne_praemien(punkte, gutschriften, jetzt, reset_threshold,
-                                         PRAEMIE_AUSNAHMEN.get(manager_id))
-            state[manager_id]["praemien"] = praemien
-            if praemien:
-                letzte = praemien[-1]
-                print(f"[{name}] Punkteprämien: {len(praemien)} Spieltag(e), zusammen "
-                      f"{sum(p['betrag'] for p in praemien):,.0f} € (zuletzt ST {letzte['spieltag']}: "
-                      f"{letzte['punkte']} Pkt = {letzte['betrag']:,.0f} €)")
+        # Punkteprämie: Spieltagspunkte von der API holen und dauerhaft
+        # speichern (faellt der Abruf aus, gilt der zuletzt gespeicherte Stand).
+        punkte = state[manager_id].setdefault("spieltagspunkte", {})
+        frisch = lade_spieltagspunkte(league_id, manager_id, headers)
+        if frisch:
+            punkte.update({str(d): p for d, p in frisch.items()})
+        praemien = berechne_praemien(punkte, gutschriften, jetzt, reset_threshold,
+                                     PRAEMIE_AUSNAHMEN.get(manager_id))
+        state[manager_id]["praemien"] = praemien
+        if praemien:
+            letzte = praemien[-1]
+            print(f"[{name}] Punkteprämien: {len(praemien)} Spieltag(e), zusammen "
+                  f"{sum(p['betrag'] for p in praemien):,.0f} € (zuletzt ST {letzte['spieltag']}: "
+                  f"{letzte['punkte']} Pkt = {letzte['betrag']:,.0f} €)")
 
-            # Komplette Kette neu berechnen: erfasst auch Transfers, die erst
-            # spaeter im Archiv aufgetaucht sind, und korrigierte Startbudgets.
-            alte_budgets = {e["date"]: e.get("budget") for e in history}
-            recompute_history(history, effektives_start_budget, transfers_store,
-                              manager_id, reset_threshold, praemien)
-            geaendert = [
-                e for e in history
-                if alte_budgets.get(e["date"]) is not None
-                and abs(alte_budgets[e["date"]] - e["budget"]) > 0.01
-            ]
-            if geaendert:
-                erster = geaendert[0]
-                print(f"[{name}] Budget-Kette ab {erster['date']} korrigiert "
-                      f"({len(geaendert)} Tag(e), heute jetzt {history[-1]['budget']:,.0f} €).")
+        # Komplette Kette neu berechnen: erfasst auch Transfers, die erst
+        # spaeter im Archiv aufgetaucht sind, und korrigierte Startbudgets.
+        alte_budgets = {e["date"]: e.get("budget") for e in history}
+        recompute_history(history, effektives_start_budget, transfers_store,
+                          manager_id, reset_threshold, praemien)
+        geaendert = [
+            e for e in history
+            if alte_budgets.get(e["date"]) is not None
+            and abs(alte_budgets[e["date"]] - e["budget"]) > 0.01
+        ]
+        if geaendert:
+            erster = geaendert[0]
+            print(f"[{name}] Budget-Kette ab {erster['date']} korrigiert "
+                  f"({len(geaendert)} Tag(e), heute jetzt {history[-1]['budget']:,.0f} €).")
 
-            day_result = dict(history[-1])
-            state[manager_id]["berechnet_um"] = jetzt_iso
+        day_result = dict(history[-1])
+        state[manager_id]["berechnet_um"] = jetzt_iso
 
         zeilen.append({"Manager": name, **day_result})
 
     if after_reset:
         config["after_reset"] = 0
         config["neue_saison"] = 0
+        config.pop("reset_zeit", None)
         save_config(config)
         print("=== AFTER_RESET abgeschlossen, config.json auf after_reset=0 zurückgesetzt ===")
 
