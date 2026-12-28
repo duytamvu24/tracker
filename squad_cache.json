@@ -62,6 +62,13 @@
       "marktwert": 500000,
       "position": "TW",
       "mw_aenderung": 0
+    },
+    {
+      "id": "2939",
+      "name": "Dinkçi",
+      "marktwert": 10729321,
+      "position": "MF",
+      "mw_aenderung": 132970
     }
   ],
   "3181699": [
@@ -154,6 +161,13 @@
       "name": "Schubert",
       "marktwert": 500000,
       "position": "TW",
+      "mw_aenderung": 0
+    },
+    {
+      "id": "11253",
+      "name": "Mickelson",
+      "marktwert": 500000,
+      "position": "ABW",
       "mw_aenderung": 0
     }
   ],
@@ -355,6 +369,27 @@
       "marktwert": 22488419,
       "position": "ABW",
       "mw_aenderung": 214984
+    },
+    {
+      "id": "2498",
+      "name": "Baack",
+      "marktwert": 4243106,
+      "position": "MF",
+      "mw_aenderung": 171887
+    },
+    {
+      "id": "14256",
+      "name": "El Ouahdi",
+      "marktwert": 6043828,
+      "position": "ABW",
+      "mw_aenderung": 114569
+    },
+    {
+      "id": "6217",
+      "name": "Philippe",
+      "marktwert": 2064962,
+      "position": "ST",
+      "mw_aenderung": 283818
     }
   ],
   "3458038": [
