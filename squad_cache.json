@@ -183,6 +183,13 @@
       "marktwert": 10251280,
       "position": "ABW",
       "mw_aenderung": 165678
+    },
+    {
+      "id": "4406",
+      "name": "Dina Ebimbe",
+      "marktwert": 500000,
+      "position": "MF",
+      "mw_aenderung": -31265
     }
   ],
   "3181707": [
@@ -390,6 +397,13 @@
       "marktwert": 2316560,
       "position": "ST",
       "mw_aenderung": 251598
+    },
+    {
+      "id": "2176",
+      "name": "Höler",
+      "marktwert": 2425115,
+      "position": "ST",
+      "mw_aenderung": 246237
     }
   ],
   "3458038": [
@@ -457,13 +471,6 @@
       "mw_aenderung": 0
     },
     {
-      "id": "1858",
-      "name": "Jung",
-      "marktwert": 500000,
-      "position": "ABW",
-      "mw_aenderung": 0
-    },
-    {
       "id": "3281",
       "name": "Reis",
       "marktwert": 15793135,
@@ -490,6 +497,13 @@
       "marktwert": 8797987,
       "position": "ABW",
       "mw_aenderung": 136450
+    },
+    {
+      "id": "11186",
+      "name": "Maluze",
+      "marktwert": 10986493,
+      "position": "ABW",
+      "mw_aenderung": 117894
     }
   ]
 }
