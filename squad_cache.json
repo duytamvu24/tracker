@@ -136,13 +136,6 @@
       "mw_aenderung": 48256
     },
     {
-      "id": "13806",
-      "name": "Seol",
-      "marktwert": 500000,
-      "position": "ABW",
-      "mw_aenderung": 0
-    },
-    {
       "id": "15313",
       "name": "Erevbenagie",
       "marktwert": 1818953,
@@ -471,13 +464,6 @@
       "mw_aenderung": 231480
     },
     {
-      "id": "4352",
-      "name": "Nsoki",
-      "marktwert": 500000,
-      "position": "ABW",
-      "mw_aenderung": 0
-    },
-    {
       "id": "3281",
       "name": "Reis",
       "marktwert": 16028497,
@@ -525,6 +511,13 @@
       "marktwert": 2356283,
       "position": "MF",
       "mw_aenderung": 128055
+    },
+    {
+      "id": "7239",
+      "name": "Finkgräfe",
+      "marktwert": 506176,
+      "position": "ABW",
+      "mw_aenderung": 6176
     }
   ]
 }
