@@ -129,13 +129,6 @@
       "mw_aenderung": 233821
     },
     {
-      "id": "3470",
-      "name": "Caci",
-      "marktwert": 20369122,
-      "position": "ABW",
-      "mw_aenderung": 48256
-    },
-    {
       "id": "15313",
       "name": "Erevbenagie",
       "marktwert": 1818953,
@@ -183,6 +176,13 @@
       "marktwert": 2113498,
       "position": "ST",
       "mw_aenderung": 229310
+    },
+    {
+      "id": "1246",
+      "name": "Orban",
+      "marktwert": 33393911,
+      "position": "ABW",
+      "mw_aenderung": 69976
     }
   ],
   "3181707": [
@@ -250,13 +250,6 @@
       "mw_aenderung": 147720
     },
     {
-      "id": "2536",
-      "name": "Köbbing",
-      "marktwert": 500000,
-      "position": "TW",
-      "mw_aenderung": 0
-    },
-    {
       "id": "2247",
       "name": "Sosa",
       "marktwert": 16649290,
@@ -290,6 +283,20 @@
       "marktwert": 21311740,
       "position": "ABW",
       "mw_aenderung": 166764
+    },
+    {
+      "id": "6176",
+      "name": "Seiwald",
+      "marktwert": 1798020,
+      "position": "MF",
+      "mw_aenderung": 176181
+    },
+    {
+      "id": "15376",
+      "name": "Estève",
+      "marktwert": 4935917,
+      "position": "ABW",
+      "mw_aenderung": 143769
     }
   ],
   "3310917": [
@@ -327,13 +334,6 @@
       "marktwert": 1788299,
       "position": "MF",
       "mw_aenderung": 147221
-    },
-    {
-      "id": "16945",
-      "name": "Dallinga",
-      "marktwert": 500000,
-      "position": "ST",
-      "mw_aenderung": 0
     },
     {
       "id": "3069",
@@ -404,6 +404,13 @@
       "marktwert": 4939198,
       "position": "ABW",
       "mw_aenderung": 239667
+    },
+    {
+      "id": "1873",
+      "name": "Kobel",
+      "marktwert": 16502722,
+      "position": "TW",
+      "mw_aenderung": 163541
     }
   ],
   "3458038": [
@@ -518,6 +525,13 @@
       "marktwert": 506176,
       "position": "ABW",
       "mw_aenderung": 6176
+    },
+    {
+      "id": "2842",
+      "name": "Agu",
+      "marktwert": 2471767,
+      "position": "ABW",
+      "mw_aenderung": 224682
     }
   ]
 }
