@@ -53,7 +53,7 @@
       }
     ],
     "reset_threshold": "2026-12-27T08:31:00+01:00",
-    "berechnet_um": "2027-01-01T09:40:03.056558+01:00",
+    "berechnet_um": "2027-01-01T18:38:34.658773+01:00",
     "spieltagspunkte": {
       "1": 1269,
       "2": 827,
@@ -149,15 +149,15 @@
       },
       {
         "date": "2027-01-01",
-        "teamwert": 149484889.0,
-        "budget": -10058135.0,
-        "netto_transfer": 0.0,
+        "teamwert": 148984889.0,
+        "budget": -9558135.0,
+        "netto_transfer": 500000.0,
         "netto_teamwert": 139426754.0,
-        "max_gebot": 35952693.82
+        "max_gebot": 36452693.82
       }
     ],
     "reset_threshold": "2026-12-27T08:31:00+01:00",
-    "berechnet_um": "2027-01-01T09:40:03.056558+01:00",
+    "berechnet_um": "2027-01-01T18:38:34.658773+01:00",
     "spieltagspunkte": {
       "1": 1275,
       "2": 1158,
@@ -253,15 +253,15 @@
       },
       {
         "date": "2027-01-01",
-        "teamwert": 150043123.0,
-        "budget": -13524530.0,
-        "netto_transfer": -24500000.0,
-        "netto_teamwert": 136518593.0,
-        "max_gebot": 31526605.69
+        "teamwert": 151674649.0,
+        "budget": -15380085.0,
+        "netto_transfer": -26355555.0,
+        "netto_teamwert": 136294564.0,
+        "max_gebot": 29597121.12
       }
     ],
     "reset_threshold": "2026-12-27T08:31:00+01:00",
-    "berechnet_um": "2027-01-01T09:40:03.056558+01:00",
+    "berechnet_um": "2027-01-01T18:38:34.658773+01:00",
     "spieltagspunkte": {
       "1": 863,
       "2": 827,
@@ -1661,22 +1661,22 @@
       },
       {
         "date": "2027-01-01",
-        "teamwert": 147012370.0,
-        "budget": -9589708.0,
-        "netto_transfer": 0.0,
-        "netto_teamwert": 137422662.0,
-        "max_gebot": 35759770.46
+        "teamwert": 149381231.0,
+        "budget": -12201264.0,
+        "netto_transfer": -2611556.0,
+        "netto_teamwert": 137179967.0,
+        "max_gebot": 33068125.11
       }
     ],
     "reset_threshold": "2026-12-27T08:31:00+01:00",
     "budget_abgleich": {
       "date": "2027-01-01",
-      "geprueft_um": "2027-01-01T09:40:03.056558+01:00",
-      "echt": -9589708.0,
-      "tracker": -9589708.0,
+      "geprueft_um": "2027-01-01T18:38:34.658773+01:00",
+      "echt": -12201264.0,
+      "tracker": -12201264.0,
       "differenz": 0.0
     },
-    "berechnet_um": "2027-01-01T09:40:03.056558+01:00",
+    "berechnet_um": "2027-01-01T18:38:34.658773+01:00",
     "spieltagspunkte": {
       "1": 969,
       "2": 975,
@@ -1780,7 +1780,7 @@
       }
     ],
     "reset_threshold": "2026-12-27T08:31:00+01:00",
-    "berechnet_um": "2027-01-01T09:40:03.056558+01:00",
+    "berechnet_um": "2027-01-01T18:38:34.658773+01:00",
     "spieltagspunkte": {
       "1": 757,
       "2": 1123,

@@ -197,13 +197,6 @@
       "marktwert": 25393998,
       "position": "ABW",
       "mw_aenderung": 49338
-    },
-    {
-      "id": "3166",
-      "name": "Topp",
-      "marktwert": 500000,
-      "position": "ST",
-      "mw_aenderung": 0
     }
   ],
   "3181707": [
@@ -219,13 +212,6 @@
       "name": "Michel",
       "marktwert": 500000,
       "position": "ST",
-      "mw_aenderung": 0
-    },
-    {
-      "id": "7514",
-      "name": "Le Joncour",
-      "marktwert": 500000,
-      "position": "ABW",
       "mw_aenderung": 0
     },
     {
@@ -318,6 +304,13 @@
       "marktwert": 24762091,
       "position": "MF",
       "mw_aenderung": 107823
+    },
+    {
+      "id": "8872",
+      "name": "Sticker",
+      "marktwert": 2131526,
+      "position": "ABW",
+      "mw_aenderung": 215700
     }
   ],
   "3310917": [
@@ -432,6 +425,13 @@
       "marktwert": 16654811,
       "position": "TW",
       "mw_aenderung": 152089
+    },
+    {
+      "id": "14140",
+      "name": "Mensah",
+      "marktwert": 2368861,
+      "position": "ABW",
+      "mw_aenderung": 257708
     }
   ],
   "3458038": [
